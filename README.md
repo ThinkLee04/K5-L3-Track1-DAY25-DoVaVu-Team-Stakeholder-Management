@@ -19,12 +19,12 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
-| Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
+| Tên nhóm | DoVaVu |
+| Dự án và việc AI hỗ trợ | **VPOST** — Kiểm tra dữ liệu/tồn kho (`T1–T2`) và quyết định `VIẾT`/`ĐÁNH DẤU` nháp bài đăng Facebook (`T3–T5`) cho 5 Fanpage thời trang nữ từ file Excel/CSV của shop ([Tóm tắt bối cảnh VPOST](docs/vpost-context.md)) |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp: nhân viên soạn & đăng bài 5 Fanpage (duyệt nháp HITL). Người có quyền quyết định: Chủ shop (duyệt pilot, ngân sách & dùng chính thức), cùng Trưởng vận hành Fanpage và Admin Meta BM (cấp quyền OAuth/bảo mật) |
+| Giai đoạn hiện tại | Hoàn tất đánh giá PoC tĩnh (`v2` đạt `24/28 = 85,7%`, Day 21); chuẩn bị xin chạy **pilot Mức 1 (HITL duyệt 25%, giao ngày 60)** theo lộ trình Day 23 |
+| Vấn đề cần xử lý tiếp | Xin Chủ shop duyệt pilot Mức 1 trên 5 Fanpage (60 ngày) và xử lý 3 khoảng trống: (1) lỗi bịa thuộc tính mềm & gắn cờ nhầm `gia_te`, (2) mở rộng bộ đề `31 → ≥ 500` ca & đo CS9 thật (`≥ 300` bài), (3) hoàn tất hồ sơ Luật AI Đ.9/Đ.11 & bảo mật `gia_te`/khóa kênh theo NĐ 356/2025 Đ.4 |
+| Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) (Đinh Lê Thịnh & Nguyễn Thế Văn — làm song song qua nhánh riêng rồi tạo PR vào nhánh chính) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
 
