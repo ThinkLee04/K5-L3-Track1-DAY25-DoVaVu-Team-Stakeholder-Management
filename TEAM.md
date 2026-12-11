@@ -10,7 +10,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phân công (làm trên nhánh riêng rồi PR vào `master`) |
 | ---: | --- | --- | --- | --- |
 | 1 | Đinh Lê Thịnh | 2A202603953 | Trưởng nhóm · AI & Backend Engineer | Nhánh `feat/thinh-cp1-cp3`: chủ trì **Bài 1** (`01-stakeholder.md`) và **Bài 3** (`03-ai-team.md`); điền phần Thịnh trong phiếu nháp Bài 2, Bài 4 và `INDIVIDUAL`; review PR của Văn |
-| 2 | Nguyễn Thế Văn | 2A202603474 | Thành viên · PM, Eval & Compliance Lead | Nhánh `feat/van-cp2-cp4`: chủ trì **Bài 2** (`02-pitch-raci.md`) và khởi tạo **Bài 4** (`04-team-health-growth.md`); điền phần Văn trong phiếu nháp Bài 2, Bài 4 và `INDIVIDUAL`; review PR của Thịnh |
+| 2 | Nguyễn Thế Văn | 2A202603474 | Thành viên · PM, Eval & Compliance Lead | Nhánh `feat/van-cp2-cp4`: chủ trì **Bài 2** (`02-pitch-raci.md`) và hoàn thiện **Bài 4** (`04-team-health-growth.md`); điền phần Văn trong phiếu nháp Bài 2, Bài 4 và `INDIVIDUAL`; review PR của Thịnh |
 
 ## Sử dụng AI
 
@@ -35,6 +35,6 @@ Mỗi thành viên tự điền mục của mình sau khi hoàn thành phần vi
 
 ### NguyenTheVan-2A202603474
 
-- Công việc đã làm và phần bài phụ trách: `[Văn sẽ điền ở commit phần việc của Văn]`
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `[Văn sẽ điền ở commit phần việc của Văn]`
-- Điều đã học hoặc cách áp dụng vào dự án: `[Văn sẽ điền ở commit phần việc của Văn]`
+- Công việc đã làm và phần bài phụ trách: Tổng hợp bối cảnh VPOST từ Day 21–23 và thiết lập quy trình nhánh/PR song song; soạn **Bài 2** (Pitch kết luận trước cho Chủ shop, phản biện và bảng RACI 6 dòng); viết pitch cá nhân 3 câu cho Nhân viên soạn & đăng bài; chấm điểm Team Health cá nhân và tổng hợp hoàn thiện **Bài 4** (tính điểm TB/khoảng thấp–cao từ điểm của Văn và Thịnh, phân tích chênh lệch và lập kế hoạch 30 ngày khớp với Bài 3).
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `docs/vpost-context.md`, `report/team/02-pitch-raci.md`, `report/team/04-team-health-growth.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`; nhánh `docs/vpost-setup` (PR #1) và `feat/van-cp2-cp4`.
+- Điều đã học hoặc cách áp dụng vào dự án: Phân biệt tốc độ sửa code ở local với tốc độ đưa sản phẩm ra vận hành thật ở 5 Fanpage; biết cách đưa phần chưa đo (CS9) vào Pitch bằng kế hoạch đo cụ thể trước Ngày 30 và tách rạch ròi quyền A kỹ thuật (tạm dừng hệ thống) khỏi quyền A của Chủ shop (duyệt dùng chính thức).
