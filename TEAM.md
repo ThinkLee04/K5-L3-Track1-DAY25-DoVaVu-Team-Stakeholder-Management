@@ -19,6 +19,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Antigravity | Tổng hợp bối cảnh & số liệu VPOST từ các bài lab Day 15, 21, 22, 23 vào [docs/vpost-context.md](docs/vpost-context.md) và chia khung nhiệm vụ cho 2 thành viên | Đối chiếu trực tiếp từng con số (`24/28`, `31` ca v1.1, ~`68%` trống `chat_lieu`, ước lượng `300đ/bài`, lộ trình ngày `30/45/60/90`) với file gốc Day 21–23; không đưa số liệu giả định ShopViết (Day 24) vào VPOST |
+| Claude Code | Soạn Bài 1, Bài 3 và các dòng của Thịnh ở phiếu nháp Bài 2, Bài 4 | Đối chiếu số liệu với [docs/vpost-context.md](docs/vpost-context.md); thái độ và mối lo stakeholder, điểm Team Health ghi rõ là giả định/đánh giá của nhóm, Thịnh rà lại trước khi merge; Văn review PR theo RUBRIC.md |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 

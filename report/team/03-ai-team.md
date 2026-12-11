@@ -24,9 +24,9 @@ flowchart LR
     AI --> Pipe
     Pipe --> Staff
     FDE --> Staff
-    FDE -. phản hồi .-> PM
-    Legal -. hồ sơ Đ.9, Đ.11, NĐ 356 .-> PM
-    Infra -. vận hành .-> Pipe
+    FDE -.->|"phản hồi"| PM
+    Legal -.->|"hồ sơ Đ.9, Đ.11, NĐ 356"| PM
+    Infra -.->|"vận hành"| Pipe
 ```
 
 | Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm |
