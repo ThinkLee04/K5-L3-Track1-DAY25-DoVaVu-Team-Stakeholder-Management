@@ -1,16 +1,16 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- **Tên nhóm:** DoVaVu
+- **Trưởng nhóm và tài khoản GitHub:** Đinh Lê Thịnh (`ThinkLee04`)
+- **Tên dự án, mô tả ngắn và giai đoạn hiện tại:** **VPOST** — Trợ lý AI kiểm tra dữ liệu/tồn kho (`T1–T2`) và soạn nháp bài đăng Facebook (`T3–T5`) cho 5 Fanpage thời trang nữ từ Excel/CSV. Giai đoạn hiện tại: hoàn tất PoC tĩnh (`v2` đạt `24/28 = 85,7%` ở Day 21), chuẩn bị xin chạy **pilot Mức 1 (HITL duyệt 25%, giao ngày 60)** theo lộ trình Day 23. Xem chi tiết tại [Tóm tắt bối cảnh VPOST](docs/vpost-context.md).
+- **Link repo chung của nhóm:** https://github.com/ThinkLee04/K5-L3-Track1-DAY25-DoVaVu-Team-Stakeholder-Management
 
 ## Thành viên
 
-| STT | Họ và tên | MSSV | Vai trò | Phân công |
+| STT | Họ và tên | MSSV | Vai trò | Phân công (làm trên nhánh riêng rồi PR vào `master`) |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Đinh Lê Thịnh | 2A202603953 | Trưởng nhóm · AI & Backend Engineer | Nhánh `feat/thinh-cp1-cp3`: chủ trì **Bài 1** (`01-stakeholder.md`) và **Bài 3** (`03-ai-team.md`); điền phần Thịnh trong phiếu nháp Bài 2, Bài 4 và `INDIVIDUAL`; review PR của Văn |
+| 2 | Nguyễn Thế Văn | 2A202603474 | Thành viên · PM, Eval & Compliance Lead | Nhánh `feat/van-cp2-cp4`: chủ trì **Bài 2** (`02-pitch-raci.md`) và khởi tạo **Bài 4** (`04-team-health-growth.md`); điền phần Văn trong phiếu nháp Bài 2, Bài 4 và `INDIVIDUAL`; review PR của Thịnh |
 
 ## Sử dụng AI
 
@@ -18,14 +18,20 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Antigravity | Tổng hợp bối cảnh & số liệu VPOST từ các bài lab Day 15, 21, 22, 23 vào [docs/vpost-context.md](docs/vpost-context.md) và chia khung nhiệm vụ cho 2 thành viên | Đối chiếu trực tiếp từng con số (`24/28`, `31` ca v1.1, ~`68%` trống `chat_lieu`, ước lượng `300đ/bài`, lộ trình ngày `30/45/60/90`) với file gốc Day 21–23; không đưa số liệu giả định ShopViết (Day 24) vào VPOST |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-Mỗi thành viên thêm một mục theo mẫu sau.
+Mỗi thành viên tự điền mục của mình sau khi hoàn thành phần việc được giao.
 
-### HoVaTenKhongDau-MSSV
+### DinhLeThinh-2A202603953
 
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- Công việc đã làm và phần bài phụ trách: `[Thịnh tự điền sau khi làm Bài 1 & Bài 3]`
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `[Thịnh tự điền]`
+- Điều đã học hoặc cách áp dụng vào dự án: `[Thịnh tự điền]`
+
+### NguyenTheVan-2A202603474
+
+- Công việc đã làm và phần bài phụ trách: `[Văn sẽ điền ở commit phần việc của Văn]`
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `[Văn sẽ điền ở commit phần việc của Văn]`
+- Điều đã học hoặc cách áp dụng vào dự án: `[Văn sẽ điền ở commit phần việc của Văn]`
