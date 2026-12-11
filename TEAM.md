@@ -19,6 +19,9 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Antigravity | Tổng hợp bối cảnh & số liệu VPOST từ các bài lab Day 15, 21, 22, 23 vào [docs/vpost-context.md](docs/vpost-context.md) và chia khung nhiệm vụ cho 2 thành viên | Đối chiếu trực tiếp từng con số (`24/28`, `31` ca v1.1, ~`68%` trống `chat_lieu`, ước lượng `300đ/bài`, lộ trình ngày `30/45/60/90`) với file gốc Day 21–23; không đưa số liệu giả định ShopViết (Day 24) vào VPOST |
+| Claude Code | Soạn Bài 1 (`01-stakeholder.md`): ma trận, thái độ, được/mất, chiến lược | Đối chiếu bối cảnh với [docs/vpost-context.md](docs/vpost-context.md); thái độ và mối lo ghi rõ là giả định, cần hỏi trực tiếp stakeholder để xác minh |
+| Claude Code | Soạn Bài 3 (`03-ai-team.md`): kiến trúc, Team Topologies, sơ đồ, thứ tự bổ sung 3 vị trí | Chỉ dùng số liệu có trong `docs/vpost-context.md` (`24/28`, `31` ca, ~`68%` trống `chat_lieu`, mốc Ngày 30/45/60/90); Văn review theo RUBRIC.md |
+| Claude Code | Điền dòng của Thịnh ở `02-pitch-ca-nhan.md`, `04-diem-ca-nhan.md` | Điểm Team Health là đánh giá của Thịnh, đã rà lại trước khi merge |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -26,9 +29,9 @@ Mỗi thành viên tự điền mục của mình sau khi hoàn thành phần vi
 
 ### DinhLeThinh-2A202603953
 
-- Công việc đã làm và phần bài phụ trách: `[Thịnh tự điền sau khi làm Bài 1 & Bài 3]`
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `[Thịnh tự điền]`
-- Điều đã học hoặc cách áp dụng vào dự án: `[Thịnh tự điền]`
+- Công việc đã làm và phần bài phụ trách: Lập bản đồ stakeholder và chiến lược cho VPOST (Bài 1); thiết kế AI team, loại Team Topologies và thứ tự bổ sung ba vị trí (Bài 3); điền pitch cá nhân và điểm Team Health của Thịnh.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/01-stakeholder.md`, `report/team/03-ai-team.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`; nhánh `feat/thinh-cp1-cp3` (PR #3).
+- Điều đã học hoặc cách áp dụng vào dự án: Chức vụ cao chưa chắc cần quản lý chặt; xếp theo quyền chặn và mức dùng hằng ngày. Với team hai người, ưu tiên người triển khai tại shop để có log thật trước khi xin mở Mức 2.
 
 ### NguyenTheVan-2A202603474
 
