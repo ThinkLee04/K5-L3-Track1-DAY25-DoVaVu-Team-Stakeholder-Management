@@ -26,9 +26,9 @@ Mỗi thành viên tự điền mục của mình sau khi hoàn thành phần vi
 
 ### DinhLeThinh-2A202603953
 
-- Công việc đã làm và phần bài phụ trách: `[Thịnh tự điền sau khi làm Bài 1 & Bài 3]`
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `[Thịnh tự điền]`
-- Điều đã học hoặc cách áp dụng vào dự án: `[Thịnh tự điền]`
+- Công việc đã làm và phần bài phụ trách: Lập bản đồ stakeholder và chiến lược cho VPOST (Bài 1); thiết kế AI team, loại Team Topologies và thứ tự bổ sung ba vị trí (Bài 3); điền pitch cá nhân và điểm Team Health của Thịnh.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/01-stakeholder.md`, `report/team/03-ai-team.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`; nhánh `feat/thinh-cp1-cp3` (PR #3).
+- Điều đã học hoặc cách áp dụng vào dự án: Chức vụ cao chưa chắc cần quản lý chặt; xếp theo quyền chặn và mức dùng hằng ngày. Với team hai người, ưu tiên người triển khai tại shop để có log thật trước khi xin mở Mức 2.
 
 ### NguyenTheVan-2A202603474
 
